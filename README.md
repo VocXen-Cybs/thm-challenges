@@ -1,1 +1,1 @@
-# thm-challenge
+# thm-challenges
